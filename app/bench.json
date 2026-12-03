@@ -1,0 +1,104 @@
+{
+ "seeds": [
+  1,
+  10
+ ],
+ "thresholds": {
+  "exact": 1.0,
+  "jaccard": 0.6,
+  "tfidf": 0.6,
+  "minhash": 0.6
+ },
+ "by_level": {
+  "easy": {
+   "exact": {
+    "precision": 1.0,
+    "recall": 0.186,
+    "f1": 0.314,
+    "comparison_share": 0.0123,
+    "ms_per_run": 0.3
+   },
+   "jaccard": {
+    "precision": 0.729,
+    "recall": 0.919,
+    "f1": 0.813,
+    "comparison_share": 1.0,
+    "ms_per_run": 14.3
+   },
+   "tfidf": {
+    "precision": 0.728,
+    "recall": 0.972,
+    "f1": 0.833,
+    "comparison_share": 1.0,
+    "ms_per_run": 3.0
+   },
+   "minhash": {
+    "precision": 0.76,
+    "recall": 0.981,
+    "f1": 0.857,
+    "comparison_share": 0.0253,
+    "ms_per_run": 8.6
+   }
+  },
+  "medium": {
+   "exact": {
+    "precision": 1.0,
+    "recall": 0.019,
+    "f1": 0.037,
+    "comparison_share": 0.0124,
+    "ms_per_run": 0.3
+   },
+   "jaccard": {
+    "precision": 0.688,
+    "recall": 0.634,
+    "f1": 0.66,
+    "comparison_share": 1.0,
+    "ms_per_run": 13.2
+   },
+   "tfidf": {
+    "precision": 0.716,
+    "recall": 0.778,
+    "f1": 0.746,
+    "comparison_share": 1.0,
+    "ms_per_run": 3.1
+   },
+   "minhash": {
+    "precision": 0.77,
+    "recall": 0.908,
+    "f1": 0.833,
+    "comparison_share": 0.0229,
+    "ms_per_run": 8.3
+   }
+  },
+  "hard": {
+   "exact": {
+    "precision": 1.0,
+    "recall": 0.01,
+    "f1": 0.019,
+    "comparison_share": 0.0125,
+    "ms_per_run": 0.3
+   },
+   "jaccard": {
+    "precision": 0.626,
+    "recall": 0.465,
+    "f1": 0.534,
+    "comparison_share": 1.0,
+    "ms_per_run": 12.9
+   },
+   "tfidf": {
+    "precision": 0.661,
+    "recall": 0.706,
+    "f1": 0.682,
+    "comparison_share": 1.0,
+    "ms_per_run": 3.0
+   },
+   "minhash": {
+    "precision": 0.742,
+    "recall": 0.798,
+    "f1": 0.769,
+    "comparison_share": 0.0212,
+    "ms_per_run": 8.1
+   }
+  }
+ }
+}
