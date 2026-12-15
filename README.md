@@ -11,7 +11,7 @@ A project by Sandeep Sagar
   <img src="docs/mobile-pairs.png" alt="DedupeLens showing correctly found duplicate pairs" width="300">
 </p>
 
-## What it does
+## What it is
 
 - Generates fictional listings (brand, made-up series name, product kind, model code, colour, two features), then plants duplicates with typos, abbreviations, dropped or swapped words and added noise words at three noise levels.
 - Finds duplicate pairs with: exact match after cleanup, word Jaccard, TF-IDF cosine (numpy), and MinHash with LSH banding on character 3-grams (64 permutations, 16 bands of 4).
@@ -37,6 +37,8 @@ Seeds 1 to 10, about 160 records per run, default thresholds. Regenerate with `p
 | hard | tfidf | 0.66 | 0.71 | 0.68 | 100.0% |
 | hard | minhash | 0.74 | 0.80 | 0.77 | 2.1% |
 
+## Limits
+
 How to read this honestly:
 
 - The data comes from the same code that plants and grades the duplicates. Real catalogues are messier, so these scores overstate real-world results.
@@ -44,7 +46,7 @@ How to read this honestly:
 - Different products in one line share many words, so precision is the hard part. Exact match is precise but finds almost none once there is noise.
 - MinHash with banding compares only a small share of pairs. At this size it is not faster, since the code is plain Python; the saving matters with many more records.
 
-## Run locally
+## How to run it
 
 ```bash
 pip install -r requirements-dev.txt
